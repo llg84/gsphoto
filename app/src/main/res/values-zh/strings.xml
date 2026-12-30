@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GS相片</string>
+
+    <!-- ====== GSPhoto app UI ====== -->
+    <string name="gs_all">全部</string>
+    <string name="gs_generated">已生成</string>
+    <string name="gs_grant_gallery">允许读取相册</string>
+    <string name="gs_refresh">刷新</string>
+    <string name="gs_settings">设置</string>
+    <string name="gs_back">返回</string>
+    <string name="gs_exit_expanded">退出放大</string>
+    <string name="gs_toggle_splat">在本窗口切换高斯点云</string>
+    <string name="gs_expand_window">放大窗口</string>
+    <string name="gs_generate_splat">生成高斯点云</string>
+    <string name="gs_queued">排队中</string>
+    <string name="gs_loading_photo">正在加载照片…</string>
+    <string name="gs_photo">照片</string>
+    <string name="gs_empty_generated">还没有已生成的照片</string>
+    <string name="gs_empty_gallery_perm">相册为空，或点右上角刷新</string>
+    <string name="gs_empty_no_perm">授权后即可浏览本机相册（预置样例可直接查看）</string>
+    <string name="gs_queue_waiting">队列等待 %1$d 张</string>
+    <string name="gs_job_waiting">等待中</string>
+    <string name="gs_job_preparing">准备中…</string>
+    <string name="gs_job_finishing">收尾中 · %1$d%%</string>
+    <string name="gs_job_progress">%1$s · %2$d%% · 约剩 %3$ds</string>
+    <string name="gs_date_time_fmt">M月d日 a h:mm</string>
+    <string name="gs_settings_title">设置</string>
+    <string name="gs_settings_folders">相册文件夹</string>
+    <string name="gs_settings_folders_desc">仅扫描列表中目录的图片，默认包含 DCIM 和 Pictures。</string>
+    <string name="gs_settings_folders_empty">未添加文件夹，将不扫描相册图片</string>
+    <string name="gs_settings_add_folder">添加文件夹</string>
+    <string name="gs_settings_remove">移除</string>
+    <string name="gs_settings_language">显示语言</string>
+    <string name="gs_settings_language_desc">应用界面使用的显示语言</string>
+    <string name="gs_lang_system">跟随系统</string>
+    <string name="gs_lang_zh">中文</string>
+    <string name="gs_lang_en">English</string>
+    <string name="gs_folder_picker_title">选择文件夹</string>
+    <string name="gs_folder_picker_hint">点击目录进入下级</string>
+    <string name="gs_folder_picker_up">上一级</string>
+    <string name="gs_folder_picker_choose">选择当前文件夹</string>
+    <string name="gs_folder_picker_cancel">退出</string>
+    <string name="gs_folder_picker_empty">没有子文件夹</string>
+    <string name="gs_folder_picker_root_note">根目录不可选择，请进入具体文件夹</string>
+    <string-array name="gs_sample_titles">
+        <item>洞穴神庙</item>
+        <item>蓝白阶梯</item>
+        <item>石拱水影</item>
+        <item>海滨拱廊</item>
+        <item>温室长廊</item>
+        <item>老城夜拱</item>
+        <item>环形柱廊</item>
+        <item>秋日林径</item>
+        <item>石堡门洞</item>
+        <item>夜灯长巷</item>
+    </string-array>
+</resources>

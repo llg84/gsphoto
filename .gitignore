@@ -1,0 +1,50 @@
+# ===== Gradle / Android 构建产物 =====
+.gradle/
+.kotlin/
+build/
+app/build/
+app/.cxx/
+local.properties
+*.apk
+*.aab
+*.iml
+.idea/
+captures/
+
+# ===== 模型与样例：只保留入库所需 =====
+models/orig_bin/
+models/dlc/
+models/pc/
+models/bin/*.bin
+samples/assets_full/
+samples/device/
+samples/eval/
+samples/ply/
+samples/plytest/
+samples/raw/
+samples/raw2/
+samples/*.jpg
+
+# 原生源码仅作参考，不参与构建（构建使用 jniLibs 里的预编译库）
+app/src/main/cpp/
+
+# ===== 开发脚本与历史工程目录 =====
+gsphoto/
+scripts/
+tools/
+notes/
+outputs/
+diag/
+ref/
+.screenshots/
+.venv-*/
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 杂项 =====
+*.mp4
+Thumbs.db
+.DS_Store
+desktop.ini
+*.swp

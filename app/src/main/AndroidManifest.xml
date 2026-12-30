@@ -1,0 +1,27 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+        <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:name=".GSPhotoApplication"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GSPhoto">
+        <activity
+            android:name=".platform.LaunchActivity"
+            android:launchMode="singleTask"
+            android:exported="true"
+            android:configChanges="screenLayout|screenSize|smallestScreenSize|orientation|keyboardHidden|keyboard|navigation"
+            android:theme="@style/Theme.GSPhoto">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- 单 Full Space Stage：应用启动即独占全空间，页面由 Stage 内 AttachmentPanel 承载。
+                 style=1（Mixed）：虚拟面板叠加在真实环境透视上，不遮挡 VST。 -->
+            <meta-data android:name="pico.spatial.stage.id" android:value="GSPhotoStage" />
+            <meta-data android:name="pico.spatial.stage.style" android:value="1" />
+        </activity>
+    </application>
+</manifest>
